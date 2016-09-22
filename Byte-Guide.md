@@ -2,11 +2,11 @@ Address list of points of data
 
 `0x000C` - Blueprint type
 
-Unknown = 00
-Base = 02
-Small Vessel = 04
-Capital Vessel = 08
-Ground Vessel = 10
+1. Unknown = 00
+2. Base = 02
+3. Small Vessel = 04
+4. Capital Vessel = 08
+5. Ground Vessel = 10
 
 `0x8004 - 0x8005` - Reverse these and convert to decimal gives you total block count.
 
